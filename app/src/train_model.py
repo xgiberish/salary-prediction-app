@@ -9,7 +9,7 @@ from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 
 # 1. LOAD DATA
-df = pd.read_csv('data/ds_salaries.csv')
+df = pd.read_csv('data/cleaned_salaries.csv')
 
 # 2. PREPROCESSING LOGIC
 columns_to_drop = ["Unnamed: 0", "salary", "salary_currency", "job_title", "employee_residence"]
