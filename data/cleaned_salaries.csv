@@ -1,608 +1,608 @@
 work_year,experience_level,employment_type,job_title,salary_in_usd,remote_ratio,company_location,company_size
-2020,MI,FT,Data Scientist,79833,0,DE,L
-2020,SE,FT,Machine Learning Engineer,260000,0,JP,S
-2020,SE,FT,Data Engineer,109024,50,GB,M
-2020,MI,FT,Data Analyst,20000,0,HN,S
-2020,SE,FT,Machine Learning Engineer,150000,50,US,L
-2020,EN,FT,Data Analyst,72000,100,US,L
-2020,SE,FT,Data Scientist,190000,100,US,S
-2020,MI,FT,Data Scientist,35735,50,HU,L
-2020,MI,FT,Data Analyst,135000,100,US,L
-2020,SE,FT,Data Engineer,125000,50,NZ,S
-2020,EN,FT,Data Scientist,51321,0,FR,S
-2020,MI,FT,Data Scientist,40481,0,IN,L
-2020,EN,FT,Data Scientist,39916,0,FR,M
-2020,MI,FT,Data Analyst,87000,100,US,L
-2020,MI,FT,Data Analyst,85000,100,US,L
-2020,MI,FT,Data Analyst,8000,50,PK,L
-2020,EN,FT,Data Engineer,41689,100,JP,S
-2020,SE,FT,Data Engineer,114047,100,GB,S
-2020,EN,FT,Other,5707,50,IN,M
-2020,MI,FT,Data Engineer,56000,100,US,M
-2020,MI,FT,Machine Learning Engineer,43331,0,CN,M
-2020,MI,FT,Data Analyst,6072,100,IN,L
-2020,SE,FT,Data Engineer,47899,50,GR,L
-2020,MI,FT,Data Analyst,98000,0,US,M
-2020,MI,FT,Data Scientist,115000,0,AE,L
-2020,EX,FT,Management/Lead,325000,100,US,L
-2020,EN,FT,Other,42000,50,NL,L
-2020,SE,FT,Data Engineer,33511,0,MX,S
-2020,EN,CT,Data Analyst,100000,100,US,L
-2020,SE,FT,Machine Learning Engineer,117104,50,CA,L
-2020,MI,FT,Data Engineer,59303,100,DE,S
-2020,EN,FT,Data Engineer,70000,100,US,L
-2020,SE,FT,Data Scientist,68428,100,US,L
-2020,MI,FT,Other,450000,0,US,M
-2020,MI,FT,Data Analyst,46759,50,FR,L
-2020,MI,FT,Data Engineer,74130,50,AT,L
-2020,MI,FT,Other,103000,100,US,L
-2020,EN,FT,Machine Learning Engineer,250000,50,US,L
-2020,EN,FT,Data Analyst,10000,100,NG,S
-2020,EN,FT,Machine Learning Engineer,138000,100,US,S
-2020,MI,FT,Data Scientist,45760,100,US,S
-2020,EX,FT,Data Engineer,79833,50,ES,L
-2020,MI,FT,Machine Learning Engineer,50180,0,PT,M
-2020,MI,FT,Data Engineer,106000,100,US,L
-2020,MI,FT,Data Engineer,112872,50,GB,L
-2020,EN,PT,Machine Learning Engineer,15966,100,DE,S
-2020,MI,FT,Data Scientist,76958,100,GB,S
-2020,SE,FT,Data Engineer,188000,100,US,L
-2020,MI,FT,Data Scientist,105000,100,US,L
-2020,MI,FT,Data Engineer,70139,50,FR,L
-2020,EN,FT,Data Analyst,6072,0,IN,S
-2020,EN,FT,Data Analyst,91000,100,US,L
-2020,EN,FT,Other,45896,50,DK,S
-2020,EN,FT,Data Engineer,54742,100,DE,L
-2020,SE,FL,Other,60000,100,US,S
-2020,SE,FT,Data Scientist,148261,100,DE,M
-2020,MI,FT,Data Scientist,38776,100,ES,M
-2020,MI,FT,Data Scientist,118000,100,US,M
-2020,SE,FT,Data Scientist,120000,50,US,L
-2020,MI,FT,Data Scientist,138350,100,US,M
-2020,MI,FT,Data Engineer,110000,100,US,L
-2020,MI,FT,Data Engineer,130800,100,US,M
-2020,EN,PT,Data Scientist,21669,50,IT,S
-2020,SE,FT,Data Scientist,412000,100,US,L
-2020,SE,FT,Machine Learning Engineer,45618,100,HR,S
-2020,EN,FT,Data Scientist,62726,50,DE,S
-2020,EN,FT,Data Scientist,49268,0,DE,S
-2020,SE,FT,Management/Lead,190200,100,US,M
-2020,EN,FT,Data Scientist,105000,100,US,S
-2020,SE,FT,Data Scientist,91237,0,AT,S
-2020,MI,FT,Data Scientist,62726,50,LU,S
-2020,MI,FT,Data Scientist,42197,50,FR,S
-2021,EN,FT,Other,82528,50,GB,L
-2021,EX,FT,Data Analyst,150000,100,US,L
-2021,EX,FT,Management/Lead,235000,100,US,L
-2021,SE,FT,Data Scientist,53192,50,FR,L
-2021,MI,FT,Data Analyst,100000,100,US,M
-2021,MI,PT,Other,5409,50,IN,M
-2021,MI,CT,Machine Learning Engineer,270000,100,US,L
-2021,EN,FT,Data Analyst,80000,100,US,M
-2021,SE,FT,Other,79197,100,DE,L
-2021,MI,FT,Data Engineer,140000,100,US,L
-2021,MI,FT,Data Scientist,54238,50,CA,L
-2021,MI,FT,Machine Learning Engineer,47282,100,ES,S
-2021,EX,FT,Management/Lead,153667,100,PL,L
-2021,MI,FT,Data Engineer,28476,100,PL,L
-2021,EN,FT,Data Analyst,59102,50,FR,M
-2021,MI,FT,Other,110000,100,US,L
-2021,SE,FT,Data Analyst,170000,100,US,L
-2021,SE,FT,Data Analyst,80000,100,US,S
-2021,SE,FT,Data Analyst,88654,100,DK,L
-2021,EN,FT,Other,76833,100,DE,S
-2021,MI,FT,Data Analyst,19609,100,IN,L
-2021,SE,FT,Data Engineer,276000,0,US,L
-2021,EN,FT,Data Scientist,29751,50,IN,L
-2021,MI,FT,Data Engineer,89294,50,SG,L
-2021,EN,PT,Other,12000,100,US,S
-2021,MI,FT,Data Analyst,450000,100,US,L
-2021,EN,FT,Other,70000,100,US,M
-2021,MI,FT,Other,95746,100,US,S
-2021,MI,FT,Data Analyst,75000,0,US,L
-2021,SE,FT,Data Engineer,150000,100,US,L
-2021,MI,FT,Data Analyst,36259,50,US,L
-2021,MI,FT,Data Analyst,62000,0,US,L
-2021,MI,FT,Data Scientist,73000,0,US,L
-2021,MI,FT,Data Analyst,51519,50,GB,L
-2021,MI,FT,Other,187442,100,CA,L
-2021,SE,FT,Data Engineer,115000,100,US,S
-2021,SE,FT,Data Engineer,150000,100,US,M
-2021,EN,FT,Data Engineer,30428,100,IN,L
-2021,SE,FT,Machine Learning Engineer,94564,50,DE,L
-2021,SE,FT,Data Engineer,113476,100,GB,M
-2021,SE,FT,Data Engineer,103160,100,GB,S
-2021,EN,PT,Other,12000,100,US,M
-2021,MI,FT,Data Engineer,45391,100,NL,L
-2021,EN,FT,Machine Learning Engineer,225000,100,US,L
-2021,MI,FT,Data Scientist,50000,100,NG,L
-2021,MI,FT,Other,40189,100,GR,M
-2021,EN,FT,Data Analyst,90000,100,US,S
-2021,MI,FT,Data Engineer,200000,100,US,L
-2021,MI,FT,Data Engineer,60000,50,RO,M
-2021,SE,FT,Data Engineer,200000,100,US,M
-2021,EN,FT,Data Analyst,50000,100,US,M
-2021,EN,FT,Data Scientist,110037,0,GB,L
-2021,EN,PT,Data Analyst,10354,50,ES,M
-2021,MI,FT,Data Scientist,151000,100,US,L
-2021,SE,FT,Machine Learning Engineer,120000,50,US,S
-2021,MI,FT,Data Scientist,9466,0,IN,S
-2021,EN,FT,Machine Learning Engineer,20000,100,IN,S
-2021,SE,FT,Data Scientist,40570,50,IN,L
-2021,EN,FT,Machine Learning Engineer,100000,50,IQ,S
-2021,EN,FT,Data Scientist,49646,50,FR,M
-2021,MI,FT,Machine Learning Engineer,38400,100,US,M
-2021,SE,FT,Other,24000,100,BR,M
-2021,EN,FT,Data Scientist,100000,0,US,S
-2021,MI,FT,Data Analyst,90000,100,US,M
-2021,MI,FT,Machine Learning Engineer,63711,50,JP,S
-2021,MI,FT,Machine Learning Engineer,77364,50,JP,S
-2021,SE,FT,Data Scientist,220000,0,US,L
-2021,EN,FT,Data Scientist,80000,100,US,M
-2021,MI,FT,Data Analyst,135000,100,US,L
-2021,SE,FT,Management/Lead,240000,0,US,L
-2021,SE,FT,Data Engineer,150000,0,US,L
-2021,MI,FT,Data Scientist,82500,100,US,S
-2021,MI,FT,Data Engineer,100000,100,US,L
-2021,SE,FT,Machine Learning Engineer,82744,50,BE,M
-2021,MI,FT,Other,62649,50,FR,M
-2021,MI,FT,Data Engineer,90000,100,US,L
-2021,SE,FT,Data Engineer,153000,100,US,L
-2021,SE,FT,Data Engineer,160000,100,US,S
-2021,SE,FT,Management/Lead,168000,0,JP,S
-2021,MI,FT,Data Scientist,150000,100,US,M
-2021,MI,FT,Data Scientist,75774,100,CA,L
-2021,EN,FT,Data Scientist,13400,100,UA,L
-2021,SE,FT,Management/Lead,144000,100,US,L
-2021,SE,FT,Other,127221,50,CA,L
-2021,MI,FT,Data Scientist,119059,100,IL,M
-2021,MI,FT,Machine Learning Engineer,423000,50,US,L
-2021,SE,FT,Management/Lead,120000,100,US,M
-2021,EN,FT,Machine Learning Engineer,125000,100,US,S
-2021,EX,FT,Management/Lead,230000,50,RU,L
-2021,EX,FT,Management/Lead,85000,0,RU,M
-2021,MI,FT,Data Engineer,28369,50,MT,L
-2021,EN,FT,Other,63831,50,DE,L
-2021,EX,FT,Management/Lead,130026,50,DE,M
-2021,SE,FT,Other,165000,100,US,L
-2021,EN,FT,Data Engineer,80000,100,US,L
-2021,EX,FT,Management/Lead,250000,0,US,L
-2021,EN,FT,Data Analyst,55000,50,US,S
-2021,MI,FT,Other,150000,100,US,L
-2021,MI,FT,Other,170000,100,US,L
-2021,MI,FT,Data Engineer,82528,100,GB,L
-2021,EN,FT,Data Analyst,60000,100,US,S
-2021,SE,FT,Data Scientist,235000,100,US,L
-2021,SE,FT,Other,60757,50,PT,L
-2021,SE,FT,Data Engineer,174000,100,US,L
-2021,MI,FT,Data Scientist,2859,0,MX,S
-2021,MI,FT,Data Scientist,40038,100,CL,L
-2021,EN,FT,Machine Learning Engineer,81000,50,US,S
-2021,MI,FT,Data Scientist,5679,100,US,S
-2021,MI,FT,Data Engineer,22611,0,IN,L
-2021,MI,FT,Data Scientist,90734,50,DE,L
-2021,MI,FT,Data Engineer,26005,0,US,L
-2021,SE,FT,Data Analyst,61896,50,GB,L
-2021,MI,FL,Machine Learning Engineer,12000,50,PK,M
-2021,MI,FT,Data Engineer,4000,100,IR,M
-2021,SE,FT,Other,50000,100,GB,M
-2021,EX,FT,Other,69741,100,ES,S
-2021,SE,FT,Data Engineer,76833,50,GB,S
-2021,MI,FT,Machine Learning Engineer,74000,50,JP,S
-2021,SE,FT,Management/Lead,152000,100,FR,L
-2021,EN,FT,Machine Learning Engineer,21844,50,CO,M
-2021,MI,FT,Data Engineer,18000,0,MD,S
-2021,SE,FT,Management/Lead,174000,100,US,L
-2021,SE,FT,Other,96113,50,CA,L
-2021,MI,FT,Data Scientist,147000,50,US,L
-2021,EN,FT,Data Analyst,9272,100,KE,S
-2021,SE,FT,Machine Learning Engineer,24342,100,IN,L
-2021,SE,FT,Management/Lead,54094,50,US,L
-2021,EN,FT,Other,90000,100,US,S
-2021,MI,FT,Data Scientist,61467,50,AT,M
-2021,SE,FT,Machine Learning Engineer,195000,100,US,M
-2021,MI,FT,Data Scientist,37825,100,ES,L
-2021,SE,FT,Other,50000,100,US,S
-2021,MI,FT,Data Scientist,160000,100,US,L
-2021,MI,FT,Data Scientist,12901,0,BR,S
-2021,SE,FT,Machine Learning Engineer,200000,100,US,L
-2021,SE,FT,Data Engineer,165000,0,US,M
-2021,MI,FL,Data Engineer,20000,0,US,L
-2021,SE,FT,Management/Lead,120000,0,US,L
-2021,MI,FT,Machine Learning Engineer,24823,50,SI,L
-2021,MI,FT,Other,56738,50,FR,S
-2021,MI,FT,Data Engineer,66022,50,GB,S
-2021,EN,FT,Data Engineer,5882,0,CH,L
-2021,EN,FT,Machine Learning Engineer,24823,50,DE,M
-2021,SE,FT,Data Engineer,185000,100,US,L
-2021,EN,PT,Other,28609,50,DK,S
-2021,MI,FT,Data Scientist,90734,50,DE,L
-2021,MI,FT,Machine Learning Engineer,88654,100,BE,M
-2021,SE,FT,Management/Lead,140000,100,US,L
-2021,MI,FT,Machine Learning Engineer,46597,100,PL,L
-2021,MI,FT,Data Scientist,116914,50,GB,L
-2021,MI,FT,Data Scientist,33808,0,IN,M
-2021,MI,FT,Data Scientist,56256,50,GB,L
-2021,SE,FT,Machine Learning Engineer,225000,100,CA,L
-2021,EX,CT,Data Scientist,416000,100,US,S
-2021,SE,FT,Data Scientist,87738,100,CA,S
-2021,MI,FT,Data Scientist,88654,50,DE,L
-2021,SE,FT,Data Scientist,135000,0,US,L
-2021,SE,FT,Data Analyst,71786,100,CA,M
-2021,EN,FT,Data Engineer,16228,100,IN,L
-2021,SE,FT,Machine Learning Engineer,256000,100,US,S
-2021,SE,FT,Data Engineer,200000,100,US,L
-2021,SE,FT,Data Analyst,200000,100,US,L
-2021,MI,FT,Other,180000,100,US,L
-2021,MI,FT,Management/Lead,110000,0,US,S
-2021,MI,FT,Other,63810,100,CA,M
-2021,MI,FT,Data Scientist,46809,100,ES,M
-2021,EN,FT,Data Scientist,4000,0,VN,M
-2021,EN,FT,Data Engineer,21637,50,IN,M
-2021,SE,FT,Data Scientist,103691,100,CA,L
-2021,MI,FT,Data Analyst,80000,100,US,L
-2021,MI,FT,Data Engineer,110000,100,US,L
-2021,SE,FT,Data Scientist,165000,100,US,L
-2021,EN,FT,Other,18053,100,AS,S
-2021,MI,FT,Data Engineer,72212,50,GB,L
-2021,EN,FT,Data Scientist,36643,50,FR,L
-2021,MI,FT,Data Engineer,12103,0,TR,M
-2021,SE,FT,Data Engineer,96282,50,GB,L
-2021,SE,FT,Data Analyst,170000,100,US,M
-2021,MI,FT,Data Scientist,115000,50,US,L
-2021,EN,FT,Data Scientist,90000,100,US,S
-2021,EX,FT,Data Engineer,600000,100,US,L
-2021,EN,FT,Data Scientist,28399,100,IN,M
-2021,MI,FT,Data Analyst,93000,100,US,L
-2021,SE,FT,Other,99703,50,CA,M
-2021,MI,FT,Data Engineer,200000,100,US,L
-2021,SE,FT,Data Scientist,173762,100,DE,M
-2021,SE,FT,Machine Learning Engineer,185000,50,US,L
-2021,EX,FT,Management/Lead,141846,0,DE,L
-2021,MI,FT,Data Scientist,130000,50,US,L
-2021,SE,FT,Data Analyst,63831,50,DE,L
-2021,MI,FT,Data Scientist,16904,100,IN,S
-2021,SE,FT,Machine Learning Engineer,66265,0,IN,L
-2021,MI,FT,Data Scientist,25532,100,DE,S
-2021,SE,FT,Data Engineer,160000,50,US,S
-2021,MI,FT,Data Engineer,93150,0,US,M
-2021,MI,FT,Data Engineer,111775,0,US,M
-2021,MI,FT,Data Engineer,28016,100,TR,M
-2021,EN,FT,Data Engineer,65013,50,DE,M
-2021,EN,FT,Data Engineer,72500,100,US,L
-2021,SE,FT,Other,18907,0,BR,M
-2021,EN,FT,Other,76833,0,DE,L
-2021,EN,FT,Machine Learning Engineer,85000,100,DE,S
-2021,SE,FT,Data Scientist,77684,50,FR,M
-2021,EN,FT,Data Scientist,100000,100,US,M
-2021,EN,FT,Data Scientist,58000,50,US,L
-2021,SE,FT,Other,55000,100,ES,L
-2021,SE,FT,Data Scientist,20171,50,TR,L
-2021,EN,FT,Data Analyst,59102,100,LU,L
-2021,MI,FT,Data Engineer,112000,100,US,L
-2021,EN,FT,Other,100000,0,CN,L
-2021,MI,PT,Data Engineer,69741,100,NL,L
-2021,SE,CT,Data Scientist,105000,100,US,M
-2021,MI,FT,Other,69999,50,CZ,L
-2021,SE,FT,Management/Lead,94665,50,IN,L
-2021,SE,FT,Management/Lead,102839,100,SI,L
-2021,MI,FT,Data Scientist,109000,50,US,L
-2021,MI,FT,Machine Learning Engineer,51064,50,IT,L
-2022,SE,FT,Data Engineer,135000,100,US,M
-2022,SE,FT,Data Analyst,155000,100,US,M
-2022,SE,FT,Data Analyst,120600,100,US,M
-2022,MI,FT,Data Scientist,130000,0,US,M
-2022,MI,FT,Data Scientist,90000,0,US,M
-2022,MI,FT,Data Engineer,170000,100,US,M
-2022,MI,FT,Data Engineer,150000,100,US,M
-2022,SE,FT,Data Analyst,102100,100,US,M
-2022,SE,FT,Data Analyst,84900,100,US,M
-2022,SE,FT,Data Scientist,136620,100,US,M
-2022,SE,FT,Data Scientist,99360,100,US,M
-2022,SE,FT,Data Scientist,117789,0,GB,M
-2022,SE,FT,Data Scientist,104702,0,GB,M
-2022,SE,FT,Data Scientist,146000,100,US,M
-2022,SE,FT,Data Scientist,123000,100,US,M
-2022,EN,FT,Data Engineer,52351,100,GB,M
-2022,SE,FT,Data Analyst,99000,0,US,M
-2022,SE,FT,Data Analyst,116000,0,US,M
-2022,MI,FT,Data Analyst,106260,0,US,M
-2022,MI,FT,Data Analyst,126500,0,US,M
-2022,EX,FT,Data Engineer,242000,100,US,M
-2022,EX,FT,Data Engineer,200000,100,US,M
-2022,MI,FT,Data Scientist,65438,0,GB,M
-2022,MI,FT,Data Scientist,39263,0,GB,M
-2022,MI,FT,Data Engineer,78526,0,GB,M
-2022,MI,FT,Data Engineer,52351,0,GB,M
-2022,SE,FT,Data Scientist,165220,100,US,M
-2022,EN,FT,Data Engineer,45807,100,GB,M
-2022,SE,FT,Data Scientist,120160,100,US,M
-2022,SE,FT,Data Analyst,90320,100,US,M
-2022,SE,FT,Data Engineer,181940,0,US,M
-2022,SE,FT,Data Engineer,132320,0,US,M
-2022,SE,FT,Data Engineer,220110,0,US,M
-2022,SE,FT,Data Engineer,160080,0,US,M
-2022,SE,FT,Data Scientist,180000,0,US,L
-2022,SE,FT,Data Scientist,120000,0,US,L
-2022,SE,FT,Data Analyst,124190,100,US,M
-2022,EX,FT,Data Analyst,130000,100,US,M
-2022,EX,FT,Data Analyst,110000,100,US,M
-2022,SE,FT,Data Analyst,170000,100,US,M
-2022,MI,FT,Data Analyst,115500,100,US,M
-2022,SE,FT,Data Analyst,112900,100,US,M
-2022,SE,FT,Data Analyst,90320,100,US,M
-2022,SE,FT,Data Analyst,112900,100,US,M
-2022,SE,FT,Data Analyst,90320,100,US,M
-2022,SE,FT,Data Engineer,165400,100,US,M
-2022,SE,FT,Data Engineer,132320,100,US,M
-2022,MI,FT,Data Analyst,167000,100,US,M
-2022,SE,FT,Data Engineer,243900,100,US,M
-2022,SE,FT,Data Analyst,136600,100,US,M
-2022,SE,FT,Data Analyst,109280,100,US,M
-2022,SE,FT,Data Engineer,128875,100,US,M
-2022,SE,FT,Data Engineer,93700,100,US,M
-2022,EX,FT,Management/Lead,224000,100,US,M
-2022,EX,FT,Management/Lead,167875,100,US,M
-2022,EX,FT,Other,175000,100,US,M
-2022,SE,FT,Data Engineer,156600,100,US,M
-2022,SE,FT,Data Engineer,108800,0,US,M
-2022,SE,FT,Data Scientist,95550,0,US,M
-2022,SE,FT,Data Engineer,113000,0,US,L
-2022,SE,FT,Data Analyst,135000,100,US,M
-2022,SE,FT,Management/Lead,161342,100,US,M
-2022,SE,FT,Management/Lead,137141,100,US,M
-2022,SE,FT,Data Scientist,167000,100,US,M
-2022,SE,FT,Data Scientist,123000,100,US,M
-2022,SE,FT,Data Engineer,78526,0,GB,M
-2022,SE,FT,Data Engineer,65438,0,GB,M
-2022,SE,FT,Data Scientist,150000,0,US,M
-2022,SE,FT,Data Scientist,211500,100,US,M
-2022,SE,FT,Other,192400,100,CA,M
-2022,SE,FT,Other,90700,100,CA,M
-2022,SE,FT,Data Analyst,130000,100,CA,M
-2022,SE,FT,Data Analyst,61300,100,CA,M
-2022,SE,FT,Data Analyst,130000,100,CA,M
-2022,SE,FT,Data Analyst,61300,100,CA,M
-2022,SE,FT,Data Engineer,160000,0,US,L
-2022,SE,FT,Data Scientist,138600,100,US,M
-2022,SE,FT,Data Engineer,136000,0,US,M
-2022,MI,FT,Data Analyst,58000,0,US,S
-2022,EX,FT,Other,135000,100,US,M
-2022,SE,FT,Data Scientist,170000,100,US,M
-2022,SE,FT,Data Scientist,123000,100,US,M
-2022,SE,FT,Machine Learning Engineer,189650,0,US,M
-2022,SE,FT,Machine Learning Engineer,164996,0,US,M
-2022,MI,FT,Other,54957,0,GR,M
-2022,MI,FT,Other,54957,0,GR,M
-2022,EX,FT,Data Engineer,118187,100,CA,S
-2022,SE,FT,Data Analyst,132000,0,US,M
-2022,SE,FT,Data Engineer,165400,100,US,M
-2022,SE,FT,Other,208775,100,US,M
-2022,SE,FT,Other,147800,100,US,M
-2022,SE,FT,Data Engineer,136994,100,US,M
-2022,SE,FT,Data Engineer,101570,100,US,M
-2022,SE,FT,Data Analyst,128875,100,US,M
-2022,SE,FT,Data Analyst,93700,100,US,M
-2022,EX,FT,Machine Learning Engineer,79039,50,IN,L
-2022,SE,FT,Data Engineer,132320,100,US,M
-2022,EN,FT,Machine Learning Engineer,37300,100,GB,L
-2022,SE,FT,Data Analyst,164000,0,US,M
-2022,SE,FT,Data Engineer,155000,100,US,M
-2022,MI,FT,Machine Learning Engineer,124333,0,GB,M
-2022,MI,FT,Machine Learning Engineer,98158,0,GB,M
-2022,MI,FT,Other,120000,0,US,M
-2022,SE,FT,Data Analyst,112900,100,US,M
-2022,SE,FT,Data Analyst,90320,100,US,M
-2022,SE,FT,Management/Lead,145000,100,US,M
-2022,SE,FT,Management/Lead,105400,100,US,M
-2022,MI,FT,Machine Learning Engineer,87932,100,DE,M
-2022,MI,FT,Data Engineer,117789,0,GB,M
-2022,SE,FT,Data Scientist,215300,100,US,L
-2022,SE,FT,Data Scientist,158200,100,US,L
-2022,SE,FT,Data Engineer,209100,100,US,L
-2022,SE,FT,Data Engineer,154600,100,US,L
-2022,SE,FT,Data Analyst,115934,0,US,M
-2022,SE,FT,Data Analyst,81666,0,US,M
-2022,SE,FT,Data Engineer,175000,100,US,M
-2022,MI,FT,Data Engineer,98158,0,GB,M
-2022,MI,FT,Data Analyst,58000,0,US,S
-2022,SE,FT,Data Engineer,183600,100,US,L
-2022,MI,FT,Data Analyst,52351,100,GB,M
-2022,SE,FT,Data Scientist,180000,100,US,M
-2022,MI,FT,Data Scientist,71982,0,GB,M
-2022,MI,FT,Data Scientist,45807,0,GB,M
-2022,MI,FT,Data Engineer,65949,100,GR,M
-2022,MI,FT,Data Engineer,49461,100,GR,M
-2022,MI,FT,Data Engineer,78526,100,GB,M
-2022,MI,FT,Data Engineer,58894,100,GB,M
-2022,SE,FT,Data Scientist,260000,100,US,M
-2022,SE,FT,Other,60000,100,MX,L
-2022,MI,FT,Data Engineer,63900,0,US,M
-2022,MI,FT,Machine Learning Engineer,160000,100,US,L
-2022,MI,FT,Machine Learning Engineer,112300,100,US,L
-2022,MI,FT,Management/Lead,241000,100,US,M
-2022,MI,FT,Management/Lead,159000,100,US,M
-2022,SE,FT,Data Scientist,180000,0,US,M
-2022,SE,FT,Data Scientist,80000,0,US,M
-2022,MI,FT,Data Engineer,82900,0,US,M
-2022,SE,FT,Data Engineer,100800,100,US,L
-2022,MI,FT,Data Engineer,49461,100,ES,M
-2022,SE,FT,Data Scientist,140400,0,US,L
-2022,MI,FT,Data Analyst,39263,100,GB,M
-2022,MI,FT,Data Analyst,43966,100,ES,M
-2022,MI,FT,Data Analyst,32974,100,ES,M
-2022,MI,FT,Data Engineer,87932,100,ES,M
-2022,MI,FT,Data Engineer,76940,100,ES,M
-2022,MI,FT,Data Engineer,104702,100,GB,M
-2022,MI,FT,Data Engineer,91614,100,GB,M
-2022,MI,FT,Data Engineer,65949,100,ES,M
-2022,MI,FT,Data Engineer,87932,100,GR,M
-2022,SE,FT,Machine Learning Engineer,189650,0,US,M
-2022,SE,FT,Machine Learning Engineer,164996,0,US,M
-2022,MI,FT,Data Analyst,43966,100,GR,M
-2022,MI,FT,Data Analyst,32974,100,GR,M
-2022,MI,FT,Data Engineer,98158,100,GB,M
-2022,MI,FT,Data Engineer,78526,100,GB,M
-2022,SE,FT,Data Scientist,215300,0,US,L
-2022,MI,FT,Data Engineer,76940,100,GR,M
-2022,SE,FT,Data Engineer,209100,100,US,L
-2022,SE,FT,Data Engineer,154600,100,US,L
-2022,SE,FT,Data Engineer,180000,100,US,M
-2022,EN,FT,Machine Learning Engineer,21983,100,PT,L
-2022,SE,FT,Data Engineer,80000,100,US,M
-2022,MI,FT,Machine Learning Engineer,78791,100,CA,M
-2022,EX,FT,Management/Lead,196979,50,CA,L
-2022,MI,FT,Machine Learning Engineer,120000,100,US,S
-2022,EN,FT,Other,125000,0,US,M
-2022,MI,FT,Other,37236,50,US,L
-2022,SE,FT,Data Engineer,105000,100,US,M
-2022,SE,FT,Machine Learning Engineer,87932,0,DE,M
-2022,MI,FT,Data Analyst,18442,100,IN,M
-2022,MI,FT,Data Scientist,31615,100,IN,L
-2022,MI,FT,Machine Learning Engineer,58255,50,PT,L
-2022,EN,FT,Data Analyst,100000,50,US,L
-2022,MI,PT,Data Engineer,54957,50,DE,L
-2022,EN,FT,Data Scientist,18442,100,IN,M
-2022,SE,FT,Data Scientist,162674,100,DE,M
-2022,EN,FT,Data Engineer,120000,100,US,M
-2022,SE,FT,Other,144000,50,US,L
-2022,SE,FT,Data Scientist,104890,100,US,M
-2022,SE,FT,Data Engineer,100000,100,US,M
-2022,SE,FT,Data Scientist,140000,100,US,M
-2022,MI,FT,Data Analyst,135000,100,US,M
-2022,MI,FT,Data Analyst,50000,100,US,M
-2022,SE,FT,Data Scientist,220000,100,US,M
-2022,SE,FT,Data Scientist,140000,100,US,M
-2022,MI,FT,Data Scientist,183228,0,GB,M
-2022,MI,FT,Data Scientist,91614,0,GB,M
-2022,SE,FT,Data Scientist,185100,100,US,M
-2022,SE,FT,Machine Learning Engineer,220000,100,US,M
-2022,MI,FT,Data Scientist,200000,100,US,M
-2022,MI,FT,Data Scientist,120000,100,US,M
-2022,SE,FT,Machine Learning Engineer,120000,100,AE,S
-2022,SE,FT,Machine Learning Engineer,65000,100,AE,S
-2022,EX,FT,Data Engineer,324000,100,US,M
-2022,EX,FT,Data Engineer,216000,100,US,M
-2022,SE,FT,Data Engineer,210000,100,US,M
-2022,SE,FT,Machine Learning Engineer,120000,100,US,M
-2022,SE,FT,Data Scientist,230000,100,US,M
-2022,EN,PT,Data Scientist,100000,50,DZ,M
-2022,MI,FL,Data Scientist,100000,100,US,M
-2022,EN,CT,Machine Learning Engineer,31875,100,CZ,M
-2022,SE,FT,Management/Lead,200000,100,US,M
-2022,MI,FT,Data Analyst,75000,100,CA,S
-2022,MI,FT,Data Scientist,35590,100,PL,L
-2022,SE,FT,Machine Learning Engineer,78791,100,CA,M
-2022,SE,FT,Data Scientist,100000,100,US,M
-2022,MI,FT,Machine Learning Engineer,153000,50,US,M
-2022,EN,FT,Data Engineer,58035,100,DE,M
-2022,SE,FT,Data Scientist,165000,100,US,M
-2022,SE,FT,Other,93427,50,FR,L
-2022,EN,FT,Data Scientist,52396,100,CA,L
-2022,SE,FT,Machine Learning Engineer,62651,100,NL,L
-2022,MI,FT,Management/Lead,32974,100,EE,S
-2022,EN,FT,Data Scientist,40000,100,MY,L
-2022,MI,FT,Machine Learning Engineer,87425,100,AU,L
-2022,SE,FT,Data Engineer,115000,100,US,M
-2022,EN,FT,Data Scientist,86703,50,AU,M
-2022,MI,FT,Machine Learning Engineer,75000,100,US,L
-2022,MI,FT,Other,64849,0,AT,L
-2022,EN,FT,Other,120000,100,US,L
-2022,MI,FT,Data Scientist,157000,100,US,L
-2022,EN,FT,Other,150000,100,AU,S
-2022,MI,FT,Data Analyst,70912,50,CA,L
-2022,EN,FT,Data Engineer,65000,100,US,S
-2022,SE,FT,Machine Learning Engineer,71444,100,IE,S
-2022,EN,FT,Other,20000,0,PK,M
-2022,MI,FT,Data Scientist,48000,100,US,S
-2022,SE,FT,Management/Lead,152500,100,US,M
-2022,MI,FT,Data Engineer,68147,100,FR,M
-2022,MI,FT,Data Scientist,122346,0,CH,L
-2022,SE,FT,Data Scientist,380000,100,US,L
-2022,MI,FT,Data Scientist,69336,100,CA,M
-2022,EN,FT,Other,10000,100,LU,M
-2022,MI,FT,Data Analyst,20000,100,GR,S
-2022,SE,FT,Other,405000,100,US,L
-2022,MI,FT,Data Scientist,135000,100,US,L
-2022,SE,FT,Data Scientist,177000,100,US,L
-2022,MI,FT,Data Scientist,78000,100,US,M
-2022,SE,FT,Data Analyst,135000,100,US,M
-2022,SE,FT,Data Analyst,100000,100,US,M
-2022,SE,FT,Data Analyst,90320,100,US,M
-2022,MI,FT,Data Analyst,85000,0,CA,M
-2022,MI,FT,Data Analyst,75000,0,CA,M
-2022,SE,FT,Machine Learning Engineer,214000,100,US,M
-2022,SE,FT,Machine Learning Engineer,192600,100,US,M
-2022,SE,FT,Other,266400,100,US,M
-2022,SE,FT,Other,213120,100,US,M
-2022,SE,FT,Data Analyst,112900,100,US,M
-2022,SE,FT,Data Engineer,155000,100,US,M
-2022,MI,FT,Data Scientist,141300,0,US,M
-2022,MI,FT,Data Scientist,102100,0,US,M
-2022,SE,FT,Data Analyst,115934,100,US,M
-2022,SE,FT,Data Analyst,81666,100,US,M
-2022,MI,FT,Data Engineer,206699,0,US,M
-2022,MI,FT,Data Engineer,99100,0,US,M
-2022,SE,FT,Data Engineer,130000,100,US,M
-2022,SE,FT,Data Engineer,115000,100,US,M
-2022,SE,FT,Data Engineer,110500,100,US,M
-2022,SE,FT,Data Engineer,130000,100,US,M
-2022,SE,FT,Data Analyst,99050,100,US,M
-2022,SE,FT,Data Engineer,160000,100,US,M
-2022,SE,FT,Data Scientist,205300,0,US,L
-2022,SE,FT,Data Scientist,140400,0,US,L
-2022,SE,FT,Data Scientist,176000,100,US,M
-2022,SE,FT,Data Scientist,144000,100,US,M
-2022,SE,FT,Data Engineer,200100,100,US,M
-2022,SE,FT,Data Engineer,160000,100,US,M
-2022,SE,FT,Data Engineer,145000,100,US,M
-2022,SE,FT,Data Engineer,70500,0,US,M
-2022,SE,FT,Data Scientist,205300,0,US,M
-2022,SE,FT,Data Scientist,140400,0,US,M
-2022,SE,FT,Other,205300,0,US,M
-2022,SE,FT,Other,184700,0,US,M
-2022,SE,FT,Data Engineer,175100,100,US,M
-2022,SE,FT,Data Engineer,140250,100,US,M
-2022,SE,FT,Data Analyst,116150,100,US,M
-2022,SE,FT,Data Engineer,54000,0,US,M
-2022,SE,FT,Data Analyst,170000,100,US,M
-2022,MI,FT,Data Analyst,65438,0,GB,M
-2022,SE,FT,Data Analyst,80000,100,US,M
-2022,SE,FT,Data Scientist,140000,100,US,M
-2022,SE,FT,Data Scientist,210000,100,US,M
-2022,SE,FT,Data Scientist,140000,100,US,M
-2022,SE,FT,Data Analyst,100000,100,US,M
-2022,SE,FT,Data Analyst,69000,100,US,M
-2022,SE,FT,Data Scientist,210000,100,US,M
-2022,SE,FT,Data Scientist,140000,100,US,M
-2022,SE,FT,Data Scientist,210000,100,US,M
-2022,SE,FT,Data Analyst,150075,100,US,M
-2022,SE,FT,Data Engineer,100000,100,US,M
-2022,SE,FT,Data Engineer,25000,100,US,M
-2022,SE,FT,Data Analyst,126500,100,US,M
-2022,SE,FT,Data Analyst,106260,100,US,M
-2022,SE,FT,Data Engineer,220110,100,US,M
-2022,SE,FT,Data Engineer,160080,100,US,M
-2022,SE,FT,Data Analyst,105000,100,US,M
-2022,SE,FT,Data Analyst,110925,100,US,M
-2022,MI,FT,Data Analyst,45807,0,GB,M
-2022,SE,FT,Data Scientist,140000,100,US,M
-2022,SE,FT,Data Analyst,99000,0,US,M
-2022,SE,FT,Data Analyst,60000,100,US,M
-2022,SE,FT,Other,192564,100,US,M
-2022,SE,FT,Other,144854,100,US,M
-2022,SE,FT,Data Scientist,230000,100,US,M
-2022,SE,FT,Data Scientist,150000,100,US,M
-2022,SE,FT,Management/Lead,150260,100,US,M
-2022,SE,FT,Management/Lead,109280,100,US,M
-2022,SE,FT,Data Scientist,210000,100,US,M
-2022,SE,FT,Data Analyst,170000,100,US,M
-2022,MI,FT,Data Scientist,160000,100,US,M
-2022,MI,FT,Data Scientist,130000,100,US,M
-2022,EN,FT,Data Analyst,67000,0,CA,M
-2022,EN,FT,Data Analyst,52000,0,CA,M
-2022,SE,FT,Data Engineer,154000,100,US,M
-2022,SE,FT,Data Engineer,126000,100,US,M
-2022,SE,FT,Data Analyst,129000,0,US,M
-2022,SE,FT,Data Analyst,150000,100,US,M
-2022,MI,FT,Other,200000,100,US,L
+2020,Mid-level,FT,Data Scientist,79833,0,Germany,Large
+2020,Senior,FT,Machine Learning Engineer,260000,0,Japan,Small
+2020,Senior,FT,Data Engineer,109024,50,United Kingdom,Medium
+2020,Mid-level,FT,Data Analyst,20000,0,OTHER,Small
+2020,Senior,FT,Machine Learning Engineer,150000,50,United States,Large
+2020,Entry-level,FT,Data Analyst,72000,100,United States,Large
+2020,Senior,FT,Data Scientist,190000,100,United States,Small
+2020,Mid-level,FT,Data Scientist,35735,50,OTHER,Large
+2020,Mid-level,FT,Data Analyst,135000,100,United States,Large
+2020,Senior,FT,Data Engineer,125000,50,OTHER,Small
+2020,Entry-level,FT,Data Scientist,51321,0,France,Small
+2020,Mid-level,FT,Data Scientist,40481,0,India,Large
+2020,Entry-level,FT,Data Scientist,39916,0,France,Medium
+2020,Mid-level,FT,Data Analyst,87000,100,United States,Large
+2020,Mid-level,FT,Data Analyst,85000,100,United States,Large
+2020,Mid-level,FT,Data Analyst,8000,50,Pakistan,Large
+2020,Entry-level,FT,Data Engineer,41689,100,Japan,Small
+2020,Senior,FT,Data Engineer,114047,100,United Kingdom,Small
+2020,Entry-level,FT,Other,5707,50,India,Medium
+2020,Mid-level,FT,Data Engineer,56000,100,United States,Medium
+2020,Mid-level,FT,Machine Learning Engineer,43331,0,OTHER,Medium
+2020,Mid-level,FT,Data Analyst,6072,100,India,Large
+2020,Senior,FT,Data Engineer,47899,50,Greece,Large
+2020,Mid-level,FT,Data Analyst,98000,0,United States,Medium
+2020,Mid-level,FT,Data Scientist,115000,0,AE,Large
+2020,Executive,FT,Management/Lead,325000,100,United States,Large
+2020,Entry-level,FT,Other,42000,50,Netherlands,Large
+2020,Senior,FT,Data Engineer,33511,0,OTHER,Small
+2020,Entry-level,CT,Data Analyst,100000,100,United States,Large
+2020,Senior,FT,Machine Learning Engineer,117104,50,Canada,Large
+2020,Mid-level,FT,Data Engineer,59303,100,Germany,Small
+2020,Entry-level,FT,Data Engineer,70000,100,United States,Large
+2020,Senior,FT,Data Scientist,68428,100,United States,Large
+2020,Mid-level,FT,Other,450000,0,United States,Medium
+2020,Mid-level,FT,Data Analyst,46759,50,France,Large
+2020,Mid-level,FT,Data Engineer,74130,50,AT,Large
+2020,Mid-level,FT,Other,103000,100,United States,Large
+2020,Entry-level,FT,Machine Learning Engineer,250000,50,United States,Large
+2020,Entry-level,FT,Data Analyst,10000,100,OTHER,Small
+2020,Entry-level,FT,Machine Learning Engineer,138000,100,United States,Small
+2020,Mid-level,FT,Data Scientist,45760,100,United States,Small
+2020,Executive,FT,Data Engineer,79833,50,Spain,Large
+2020,Mid-level,FT,Machine Learning Engineer,50180,0,Portugal,Medium
+2020,Mid-level,FT,Data Engineer,106000,100,United States,Large
+2020,Mid-level,FT,Data Engineer,112872,50,United Kingdom,Large
+2020,Entry-level,PT,Machine Learning Engineer,15966,100,Germany,Small
+2020,Mid-level,FT,Data Scientist,76958,100,United Kingdom,Small
+2020,Senior,FT,Data Engineer,188000,100,United States,Large
+2020,Mid-level,FT,Data Scientist,105000,100,United States,Large
+2020,Mid-level,FT,Data Engineer,70139,50,France,Large
+2020,Entry-level,FT,Data Analyst,6072,0,India,Small
+2020,Entry-level,FT,Data Analyst,91000,100,United States,Large
+2020,Entry-level,FT,Other,45896,50,OTHER,Small
+2020,Entry-level,FT,Data Engineer,54742,100,Germany,Large
+2020,Senior,FL,Other,60000,100,United States,Small
+2020,Senior,FT,Data Scientist,148261,100,Germany,Medium
+2020,Mid-level,FT,Data Scientist,38776,100,Spain,Medium
+2020,Mid-level,FT,Data Scientist,118000,100,United States,Medium
+2020,Senior,FT,Data Scientist,120000,50,United States,Large
+2020,Mid-level,FT,Data Scientist,138350,100,United States,Medium
+2020,Mid-level,FT,Data Engineer,110000,100,United States,Large
+2020,Mid-level,FT,Data Engineer,130800,100,United States,Medium
+2020,Entry-level,PT,Data Scientist,21669,50,OTHER,Small
+2020,Senior,FT,Data Scientist,412000,100,United States,Large
+2020,Senior,FT,Machine Learning Engineer,45618,100,OTHER,Small
+2020,Entry-level,FT,Data Scientist,62726,50,Germany,Small
+2020,Entry-level,FT,Data Scientist,49268,0,Germany,Small
+2020,Senior,FT,Management/Lead,190200,100,United States,Medium
+2020,Entry-level,FT,Data Scientist,105000,100,United States,Small
+2020,Senior,FT,Data Scientist,91237,0,AT,Small
+2020,Mid-level,FT,Data Scientist,62726,50,OTHER,Small
+2020,Mid-level,FT,Data Scientist,42197,50,France,Small
+2021,Entry-level,FT,Other,82528,50,United Kingdom,Large
+2021,Executive,FT,Data Analyst,150000,100,United States,Large
+2021,Executive,FT,Management/Lead,235000,100,United States,Large
+2021,Senior,FT,Data Scientist,53192,50,France,Large
+2021,Mid-level,FT,Data Analyst,100000,100,United States,Medium
+2021,Mid-level,PT,Other,5409,50,India,Medium
+2021,Mid-level,CT,Machine Learning Engineer,270000,100,United States,Large
+2021,Entry-level,FT,Data Analyst,80000,100,United States,Medium
+2021,Senior,FT,Other,79197,100,Germany,Large
+2021,Mid-level,FT,Data Engineer,140000,100,United States,Large
+2021,Mid-level,FT,Data Scientist,54238,50,Canada,Large
+2021,Mid-level,FT,Machine Learning Engineer,47282,100,Spain,Small
+2021,Executive,FT,Management/Lead,153667,100,Poland,Large
+2021,Mid-level,FT,Data Engineer,28476,100,Poland,Large
+2021,Entry-level,FT,Data Analyst,59102,50,France,Medium
+2021,Mid-level,FT,Other,110000,100,United States,Large
+2021,Senior,FT,Data Analyst,170000,100,United States,Large
+2021,Senior,FT,Data Analyst,80000,100,United States,Small
+2021,Senior,FT,Data Analyst,88654,100,OTHER,Large
+2021,Entry-level,FT,Other,76833,100,Germany,Small
+2021,Mid-level,FT,Data Analyst,19609,100,India,Large
+2021,Senior,FT,Data Engineer,276000,0,United States,Large
+2021,Entry-level,FT,Data Scientist,29751,50,India,Large
+2021,Mid-level,FT,Data Engineer,89294,50,OTHER,Large
+2021,Entry-level,PT,Other,12000,100,United States,Small
+2021,Mid-level,FT,Data Analyst,450000,100,United States,Large
+2021,Entry-level,FT,Other,70000,100,United States,Medium
+2021,Mid-level,FT,Other,95746,100,United States,Small
+2021,Mid-level,FT,Data Analyst,75000,0,United States,Large
+2021,Senior,FT,Data Engineer,150000,100,United States,Large
+2021,Mid-level,FT,Data Analyst,36259,50,United States,Large
+2021,Mid-level,FT,Data Analyst,62000,0,United States,Large
+2021,Mid-level,FT,Data Scientist,73000,0,United States,Large
+2021,Mid-level,FT,Data Analyst,51519,50,United Kingdom,Large
+2021,Mid-level,FT,Other,187442,100,Canada,Large
+2021,Senior,FT,Data Engineer,115000,100,United States,Small
+2021,Senior,FT,Data Engineer,150000,100,United States,Medium
+2021,Entry-level,FT,Data Engineer,30428,100,India,Large
+2021,Senior,FT,Machine Learning Engineer,94564,50,Germany,Large
+2021,Senior,FT,Data Engineer,113476,100,United Kingdom,Medium
+2021,Senior,FT,Data Engineer,103160,100,United Kingdom,Small
+2021,Entry-level,PT,Other,12000,100,United States,Medium
+2021,Mid-level,FT,Data Engineer,45391,100,Netherlands,Large
+2021,Entry-level,FT,Machine Learning Engineer,225000,100,United States,Large
+2021,Mid-level,FT,Data Scientist,50000,100,OTHER,Large
+2021,Mid-level,FT,Other,40189,100,Greece,Medium
+2021,Entry-level,FT,Data Analyst,90000,100,United States,Small
+2021,Mid-level,FT,Data Engineer,200000,100,United States,Large
+2021,Mid-level,FT,Data Engineer,60000,50,OTHER,Medium
+2021,Senior,FT,Data Engineer,200000,100,United States,Medium
+2021,Entry-level,FT,Data Analyst,50000,100,United States,Medium
+2021,Entry-level,FT,Data Scientist,110037,0,United Kingdom,Large
+2021,Entry-level,PT,Data Analyst,10354,50,Spain,Medium
+2021,Mid-level,FT,Data Scientist,151000,100,United States,Large
+2021,Senior,FT,Machine Learning Engineer,120000,50,United States,Small
+2021,Mid-level,FT,Data Scientist,9466,0,India,Small
+2021,Entry-level,FT,Machine Learning Engineer,20000,100,India,Small
+2021,Senior,FT,Data Scientist,40570,50,India,Large
+2021,Entry-level,FT,Machine Learning Engineer,100000,50,OTHER,Small
+2021,Entry-level,FT,Data Scientist,49646,50,France,Medium
+2021,Mid-level,FT,Machine Learning Engineer,38400,100,United States,Medium
+2021,Senior,FT,Other,24000,100,OTHER,Medium
+2021,Entry-level,FT,Data Scientist,100000,0,United States,Small
+2021,Mid-level,FT,Data Analyst,90000,100,United States,Medium
+2021,Mid-level,FT,Machine Learning Engineer,63711,50,Japan,Small
+2021,Mid-level,FT,Machine Learning Engineer,77364,50,Japan,Small
+2021,Senior,FT,Data Scientist,220000,0,United States,Large
+2021,Entry-level,FT,Data Scientist,80000,100,United States,Medium
+2021,Mid-level,FT,Data Analyst,135000,100,United States,Large
+2021,Senior,FT,Management/Lead,240000,0,United States,Large
+2021,Senior,FT,Data Engineer,150000,0,United States,Large
+2021,Mid-level,FT,Data Scientist,82500,100,United States,Small
+2021,Mid-level,FT,Data Engineer,100000,100,United States,Large
+2021,Senior,FT,Machine Learning Engineer,82744,50,OTHER,Medium
+2021,Mid-level,FT,Other,62649,50,France,Medium
+2021,Mid-level,FT,Data Engineer,90000,100,United States,Large
+2021,Senior,FT,Data Engineer,153000,100,United States,Large
+2021,Senior,FT,Data Engineer,160000,100,United States,Small
+2021,Senior,FT,Management/Lead,168000,0,Japan,Small
+2021,Mid-level,FT,Data Scientist,150000,100,United States,Medium
+2021,Mid-level,FT,Data Scientist,75774,100,Canada,Large
+2021,Entry-level,FT,Data Scientist,13400,100,OTHER,Large
+2021,Senior,FT,Management/Lead,144000,100,United States,Large
+2021,Senior,FT,Other,127221,50,Canada,Large
+2021,Mid-level,FT,Data Scientist,119059,100,OTHER,Medium
+2021,Mid-level,FT,Machine Learning Engineer,423000,50,United States,Large
+2021,Senior,FT,Management/Lead,120000,100,United States,Medium
+2021,Entry-level,FT,Machine Learning Engineer,125000,100,United States,Small
+2021,Executive,FT,Management/Lead,230000,50,OTHER,Large
+2021,Executive,FT,Management/Lead,85000,0,OTHER,Medium
+2021,Mid-level,FT,Data Engineer,28369,50,OTHER,Large
+2021,Entry-level,FT,Other,63831,50,Germany,Large
+2021,Executive,FT,Management/Lead,130026,50,Germany,Medium
+2021,Senior,FT,Other,165000,100,United States,Large
+2021,Entry-level,FT,Data Engineer,80000,100,United States,Large
+2021,Executive,FT,Management/Lead,250000,0,United States,Large
+2021,Entry-level,FT,Data Analyst,55000,50,United States,Small
+2021,Mid-level,FT,Other,150000,100,United States,Large
+2021,Mid-level,FT,Other,170000,100,United States,Large
+2021,Mid-level,FT,Data Engineer,82528,100,United Kingdom,Large
+2021,Entry-level,FT,Data Analyst,60000,100,United States,Small
+2021,Senior,FT,Data Scientist,235000,100,United States,Large
+2021,Senior,FT,Other,60757,50,Portugal,Large
+2021,Senior,FT,Data Engineer,174000,100,United States,Large
+2021,Mid-level,FT,Data Scientist,2859,0,OTHER,Small
+2021,Mid-level,FT,Data Scientist,40038,100,OTHER,Large
+2021,Entry-level,FT,Machine Learning Engineer,81000,50,United States,Small
+2021,Mid-level,FT,Data Scientist,5679,100,United States,Small
+2021,Mid-level,FT,Data Engineer,22611,0,India,Large
+2021,Mid-level,FT,Data Scientist,90734,50,Germany,Large
+2021,Mid-level,FT,Data Engineer,26005,0,United States,Large
+2021,Senior,FT,Data Analyst,61896,50,United Kingdom,Large
+2021,Mid-level,FL,Machine Learning Engineer,12000,50,Pakistan,Medium
+2021,Mid-level,FT,Data Engineer,4000,100,OTHER,Medium
+2021,Senior,FT,Other,50000,100,United Kingdom,Medium
+2021,Executive,FT,Other,69741,100,Spain,Small
+2021,Senior,FT,Data Engineer,76833,50,United Kingdom,Small
+2021,Mid-level,FT,Machine Learning Engineer,74000,50,Japan,Small
+2021,Senior,FT,Management/Lead,152000,100,France,Large
+2021,Entry-level,FT,Machine Learning Engineer,21844,50,OTHER,Medium
+2021,Mid-level,FT,Data Engineer,18000,0,OTHER,Small
+2021,Senior,FT,Management/Lead,174000,100,United States,Large
+2021,Senior,FT,Other,96113,50,Canada,Large
+2021,Mid-level,FT,Data Scientist,147000,50,United States,Large
+2021,Entry-level,FT,Data Analyst,9272,100,OTHER,Small
+2021,Senior,FT,Machine Learning Engineer,24342,100,India,Large
+2021,Senior,FT,Management/Lead,54094,50,United States,Large
+2021,Entry-level,FT,Other,90000,100,United States,Small
+2021,Mid-level,FT,Data Scientist,61467,50,AT,Medium
+2021,Senior,FT,Machine Learning Engineer,195000,100,United States,Medium
+2021,Mid-level,FT,Data Scientist,37825,100,Spain,Large
+2021,Senior,FT,Other,50000,100,United States,Small
+2021,Mid-level,FT,Data Scientist,160000,100,United States,Large
+2021,Mid-level,FT,Data Scientist,12901,0,OTHER,Small
+2021,Senior,FT,Machine Learning Engineer,200000,100,United States,Large
+2021,Senior,FT,Data Engineer,165000,0,United States,Medium
+2021,Mid-level,FL,Data Engineer,20000,0,United States,Large
+2021,Senior,FT,Management/Lead,120000,0,United States,Large
+2021,Mid-level,FT,Machine Learning Engineer,24823,50,OTHER,Large
+2021,Mid-level,FT,Other,56738,50,France,Small
+2021,Mid-level,FT,Data Engineer,66022,50,United Kingdom,Small
+2021,Entry-level,FT,Data Engineer,5882,0,OTHER,Large
+2021,Entry-level,FT,Machine Learning Engineer,24823,50,Germany,Medium
+2021,Senior,FT,Data Engineer,185000,100,United States,Large
+2021,Entry-level,PT,Other,28609,50,OTHER,Small
+2021,Mid-level,FT,Data Scientist,90734,50,Germany,Large
+2021,Mid-level,FT,Machine Learning Engineer,88654,100,OTHER,Medium
+2021,Senior,FT,Management/Lead,140000,100,United States,Large
+2021,Mid-level,FT,Machine Learning Engineer,46597,100,Poland,Large
+2021,Mid-level,FT,Data Scientist,116914,50,United Kingdom,Large
+2021,Mid-level,FT,Data Scientist,33808,0,India,Medium
+2021,Mid-level,FT,Data Scientist,56256,50,United Kingdom,Large
+2021,Senior,FT,Machine Learning Engineer,225000,100,Canada,Large
+2021,Executive,CT,Data Scientist,416000,100,United States,Small
+2021,Senior,FT,Data Scientist,87738,100,Canada,Small
+2021,Mid-level,FT,Data Scientist,88654,50,Germany,Large
+2021,Senior,FT,Data Scientist,135000,0,United States,Large
+2021,Senior,FT,Data Analyst,71786,100,Canada,Medium
+2021,Entry-level,FT,Data Engineer,16228,100,India,Large
+2021,Senior,FT,Machine Learning Engineer,256000,100,United States,Small
+2021,Senior,FT,Data Engineer,200000,100,United States,Large
+2021,Senior,FT,Data Analyst,200000,100,United States,Large
+2021,Mid-level,FT,Other,180000,100,United States,Large
+2021,Mid-level,FT,Management/Lead,110000,0,United States,Small
+2021,Mid-level,FT,Other,63810,100,Canada,Medium
+2021,Mid-level,FT,Data Scientist,46809,100,Spain,Medium
+2021,Entry-level,FT,Data Scientist,4000,0,OTHER,Medium
+2021,Entry-level,FT,Data Engineer,21637,50,India,Medium
+2021,Senior,FT,Data Scientist,103691,100,Canada,Large
+2021,Mid-level,FT,Data Analyst,80000,100,United States,Large
+2021,Mid-level,FT,Data Engineer,110000,100,United States,Large
+2021,Senior,FT,Data Scientist,165000,100,United States,Large
+2021,Entry-level,FT,Other,18053,100,OTHER,Small
+2021,Mid-level,FT,Data Engineer,72212,50,United Kingdom,Large
+2021,Entry-level,FT,Data Scientist,36643,50,France,Large
+2021,Mid-level,FT,Data Engineer,12103,0,OTHER,Medium
+2021,Senior,FT,Data Engineer,96282,50,United Kingdom,Large
+2021,Senior,FT,Data Analyst,170000,100,United States,Medium
+2021,Mid-level,FT,Data Scientist,115000,50,United States,Large
+2021,Entry-level,FT,Data Scientist,90000,100,United States,Small
+2021,Executive,FT,Data Engineer,600000,100,United States,Large
+2021,Entry-level,FT,Data Scientist,28399,100,India,Medium
+2021,Mid-level,FT,Data Analyst,93000,100,United States,Large
+2021,Senior,FT,Other,99703,50,Canada,Medium
+2021,Mid-level,FT,Data Engineer,200000,100,United States,Large
+2021,Senior,FT,Data Scientist,173762,100,Germany,Medium
+2021,Senior,FT,Machine Learning Engineer,185000,50,United States,Large
+2021,Executive,FT,Management/Lead,141846,0,Germany,Large
+2021,Mid-level,FT,Data Scientist,130000,50,United States,Large
+2021,Senior,FT,Data Analyst,63831,50,Germany,Large
+2021,Mid-level,FT,Data Scientist,16904,100,India,Small
+2021,Senior,FT,Machine Learning Engineer,66265,0,India,Large
+2021,Mid-level,FT,Data Scientist,25532,100,Germany,Small
+2021,Senior,FT,Data Engineer,160000,50,United States,Small
+2021,Mid-level,FT,Data Engineer,93150,0,United States,Medium
+2021,Mid-level,FT,Data Engineer,111775,0,United States,Medium
+2021,Mid-level,FT,Data Engineer,28016,100,OTHER,Medium
+2021,Entry-level,FT,Data Engineer,65013,50,Germany,Medium
+2021,Entry-level,FT,Data Engineer,72500,100,United States,Large
+2021,Senior,FT,Other,18907,0,OTHER,Medium
+2021,Entry-level,FT,Other,76833,0,Germany,Large
+2021,Entry-level,FT,Machine Learning Engineer,85000,100,Germany,Small
+2021,Senior,FT,Data Scientist,77684,50,France,Medium
+2021,Entry-level,FT,Data Scientist,100000,100,United States,Medium
+2021,Entry-level,FT,Data Scientist,58000,50,United States,Large
+2021,Senior,FT,Other,55000,100,Spain,Large
+2021,Senior,FT,Data Scientist,20171,50,OTHER,Large
+2021,Entry-level,FT,Data Analyst,59102,100,OTHER,Large
+2021,Mid-level,FT,Data Engineer,112000,100,United States,Large
+2021,Entry-level,FT,Other,100000,0,OTHER,Large
+2021,Mid-level,PT,Data Engineer,69741,100,Netherlands,Large
+2021,Senior,CT,Data Scientist,105000,100,United States,Medium
+2021,Mid-level,FT,Other,69999,50,OTHER,Large
+2021,Senior,FT,Management/Lead,94665,50,India,Large
+2021,Senior,FT,Management/Lead,102839,100,OTHER,Large
+2021,Mid-level,FT,Data Scientist,109000,50,United States,Large
+2021,Mid-level,FT,Machine Learning Engineer,51064,50,OTHER,Large
+2022,Senior,FT,Data Engineer,135000,100,United States,Medium
+2022,Senior,FT,Data Analyst,155000,100,United States,Medium
+2022,Senior,FT,Data Analyst,120600,100,United States,Medium
+2022,Mid-level,FT,Data Scientist,130000,0,United States,Medium
+2022,Mid-level,FT,Data Scientist,90000,0,United States,Medium
+2022,Mid-level,FT,Data Engineer,170000,100,United States,Medium
+2022,Mid-level,FT,Data Engineer,150000,100,United States,Medium
+2022,Senior,FT,Data Analyst,102100,100,United States,Medium
+2022,Senior,FT,Data Analyst,84900,100,United States,Medium
+2022,Senior,FT,Data Scientist,136620,100,United States,Medium
+2022,Senior,FT,Data Scientist,99360,100,United States,Medium
+2022,Senior,FT,Data Scientist,117789,0,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,104702,0,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,146000,100,United States,Medium
+2022,Senior,FT,Data Scientist,123000,100,United States,Medium
+2022,Entry-level,FT,Data Engineer,52351,100,United Kingdom,Medium
+2022,Senior,FT,Data Analyst,99000,0,United States,Medium
+2022,Senior,FT,Data Analyst,116000,0,United States,Medium
+2022,Mid-level,FT,Data Analyst,106260,0,United States,Medium
+2022,Mid-level,FT,Data Analyst,126500,0,United States,Medium
+2022,Executive,FT,Data Engineer,242000,100,United States,Medium
+2022,Executive,FT,Data Engineer,200000,100,United States,Medium
+2022,Mid-level,FT,Data Scientist,65438,0,United Kingdom,Medium
+2022,Mid-level,FT,Data Scientist,39263,0,United Kingdom,Medium
+2022,Mid-level,FT,Data Engineer,78526,0,United Kingdom,Medium
+2022,Mid-level,FT,Data Engineer,52351,0,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,165220,100,United States,Medium
+2022,Entry-level,FT,Data Engineer,45807,100,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,120160,100,United States,Medium
+2022,Senior,FT,Data Analyst,90320,100,United States,Medium
+2022,Senior,FT,Data Engineer,181940,0,United States,Medium
+2022,Senior,FT,Data Engineer,132320,0,United States,Medium
+2022,Senior,FT,Data Engineer,220110,0,United States,Medium
+2022,Senior,FT,Data Engineer,160080,0,United States,Medium
+2022,Senior,FT,Data Scientist,180000,0,United States,Large
+2022,Senior,FT,Data Scientist,120000,0,United States,Large
+2022,Senior,FT,Data Analyst,124190,100,United States,Medium
+2022,Executive,FT,Data Analyst,130000,100,United States,Medium
+2022,Executive,FT,Data Analyst,110000,100,United States,Medium
+2022,Senior,FT,Data Analyst,170000,100,United States,Medium
+2022,Mid-level,FT,Data Analyst,115500,100,United States,Medium
+2022,Senior,FT,Data Analyst,112900,100,United States,Medium
+2022,Senior,FT,Data Analyst,90320,100,United States,Medium
+2022,Senior,FT,Data Analyst,112900,100,United States,Medium
+2022,Senior,FT,Data Analyst,90320,100,United States,Medium
+2022,Senior,FT,Data Engineer,165400,100,United States,Medium
+2022,Senior,FT,Data Engineer,132320,100,United States,Medium
+2022,Mid-level,FT,Data Analyst,167000,100,United States,Medium
+2022,Senior,FT,Data Engineer,243900,100,United States,Medium
+2022,Senior,FT,Data Analyst,136600,100,United States,Medium
+2022,Senior,FT,Data Analyst,109280,100,United States,Medium
+2022,Senior,FT,Data Engineer,128875,100,United States,Medium
+2022,Senior,FT,Data Engineer,93700,100,United States,Medium
+2022,Executive,FT,Management/Lead,224000,100,United States,Medium
+2022,Executive,FT,Management/Lead,167875,100,United States,Medium
+2022,Executive,FT,Other,175000,100,United States,Medium
+2022,Senior,FT,Data Engineer,156600,100,United States,Medium
+2022,Senior,FT,Data Engineer,108800,0,United States,Medium
+2022,Senior,FT,Data Scientist,95550,0,United States,Medium
+2022,Senior,FT,Data Engineer,113000,0,United States,Large
+2022,Senior,FT,Data Analyst,135000,100,United States,Medium
+2022,Senior,FT,Management/Lead,161342,100,United States,Medium
+2022,Senior,FT,Management/Lead,137141,100,United States,Medium
+2022,Senior,FT,Data Scientist,167000,100,United States,Medium
+2022,Senior,FT,Data Scientist,123000,100,United States,Medium
+2022,Senior,FT,Data Engineer,78526,0,United Kingdom,Medium
+2022,Senior,FT,Data Engineer,65438,0,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,150000,0,United States,Medium
+2022,Senior,FT,Data Scientist,211500,100,United States,Medium
+2022,Senior,FT,Other,192400,100,Canada,Medium
+2022,Senior,FT,Other,90700,100,Canada,Medium
+2022,Senior,FT,Data Analyst,130000,100,Canada,Medium
+2022,Senior,FT,Data Analyst,61300,100,Canada,Medium
+2022,Senior,FT,Data Analyst,130000,100,Canada,Medium
+2022,Senior,FT,Data Analyst,61300,100,Canada,Medium
+2022,Senior,FT,Data Engineer,160000,0,United States,Large
+2022,Senior,FT,Data Scientist,138600,100,United States,Medium
+2022,Senior,FT,Data Engineer,136000,0,United States,Medium
+2022,Mid-level,FT,Data Analyst,58000,0,United States,Small
+2022,Executive,FT,Other,135000,100,United States,Medium
+2022,Senior,FT,Data Scientist,170000,100,United States,Medium
+2022,Senior,FT,Data Scientist,123000,100,United States,Medium
+2022,Senior,FT,Machine Learning Engineer,189650,0,United States,Medium
+2022,Senior,FT,Machine Learning Engineer,164996,0,United States,Medium
+2022,Mid-level,FT,Other,54957,0,Greece,Medium
+2022,Mid-level,FT,Other,54957,0,Greece,Medium
+2022,Executive,FT,Data Engineer,118187,100,Canada,Small
+2022,Senior,FT,Data Analyst,132000,0,United States,Medium
+2022,Senior,FT,Data Engineer,165400,100,United States,Medium
+2022,Senior,FT,Other,208775,100,United States,Medium
+2022,Senior,FT,Other,147800,100,United States,Medium
+2022,Senior,FT,Data Engineer,136994,100,United States,Medium
+2022,Senior,FT,Data Engineer,101570,100,United States,Medium
+2022,Senior,FT,Data Analyst,128875,100,United States,Medium
+2022,Senior,FT,Data Analyst,93700,100,United States,Medium
+2022,Executive,FT,Machine Learning Engineer,79039,50,India,Large
+2022,Senior,FT,Data Engineer,132320,100,United States,Medium
+2022,Entry-level,FT,Machine Learning Engineer,37300,100,United Kingdom,Large
+2022,Senior,FT,Data Analyst,164000,0,United States,Medium
+2022,Senior,FT,Data Engineer,155000,100,United States,Medium
+2022,Mid-level,FT,Machine Learning Engineer,124333,0,United Kingdom,Medium
+2022,Mid-level,FT,Machine Learning Engineer,98158,0,United Kingdom,Medium
+2022,Mid-level,FT,Other,120000,0,United States,Medium
+2022,Senior,FT,Data Analyst,112900,100,United States,Medium
+2022,Senior,FT,Data Analyst,90320,100,United States,Medium
+2022,Senior,FT,Management/Lead,145000,100,United States,Medium
+2022,Senior,FT,Management/Lead,105400,100,United States,Medium
+2022,Mid-level,FT,Machine Learning Engineer,87932,100,Germany,Medium
+2022,Mid-level,FT,Data Engineer,117789,0,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,215300,100,United States,Large
+2022,Senior,FT,Data Scientist,158200,100,United States,Large
+2022,Senior,FT,Data Engineer,209100,100,United States,Large
+2022,Senior,FT,Data Engineer,154600,100,United States,Large
+2022,Senior,FT,Data Analyst,115934,0,United States,Medium
+2022,Senior,FT,Data Analyst,81666,0,United States,Medium
+2022,Senior,FT,Data Engineer,175000,100,United States,Medium
+2022,Mid-level,FT,Data Engineer,98158,0,United Kingdom,Medium
+2022,Mid-level,FT,Data Analyst,58000,0,United States,Small
+2022,Senior,FT,Data Engineer,183600,100,United States,Large
+2022,Mid-level,FT,Data Analyst,52351,100,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,180000,100,United States,Medium
+2022,Mid-level,FT,Data Scientist,71982,0,United Kingdom,Medium
+2022,Mid-level,FT,Data Scientist,45807,0,United Kingdom,Medium
+2022,Mid-level,FT,Data Engineer,65949,100,Greece,Medium
+2022,Mid-level,FT,Data Engineer,49461,100,Greece,Medium
+2022,Mid-level,FT,Data Engineer,78526,100,United Kingdom,Medium
+2022,Mid-level,FT,Data Engineer,58894,100,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,260000,100,United States,Medium
+2022,Senior,FT,Other,60000,100,OTHER,Large
+2022,Mid-level,FT,Data Engineer,63900,0,United States,Medium
+2022,Mid-level,FT,Machine Learning Engineer,160000,100,United States,Large
+2022,Mid-level,FT,Machine Learning Engineer,112300,100,United States,Large
+2022,Mid-level,FT,Management/Lead,241000,100,United States,Medium
+2022,Mid-level,FT,Management/Lead,159000,100,United States,Medium
+2022,Senior,FT,Data Scientist,180000,0,United States,Medium
+2022,Senior,FT,Data Scientist,80000,0,United States,Medium
+2022,Mid-level,FT,Data Engineer,82900,0,United States,Medium
+2022,Senior,FT,Data Engineer,100800,100,United States,Large
+2022,Mid-level,FT,Data Engineer,49461,100,Spain,Medium
+2022,Senior,FT,Data Scientist,140400,0,United States,Large
+2022,Mid-level,FT,Data Analyst,39263,100,United Kingdom,Medium
+2022,Mid-level,FT,Data Analyst,43966,100,Spain,Medium
+2022,Mid-level,FT,Data Analyst,32974,100,Spain,Medium
+2022,Mid-level,FT,Data Engineer,87932,100,Spain,Medium
+2022,Mid-level,FT,Data Engineer,76940,100,Spain,Medium
+2022,Mid-level,FT,Data Engineer,104702,100,United Kingdom,Medium
+2022,Mid-level,FT,Data Engineer,91614,100,United Kingdom,Medium
+2022,Mid-level,FT,Data Engineer,65949,100,Spain,Medium
+2022,Mid-level,FT,Data Engineer,87932,100,Greece,Medium
+2022,Senior,FT,Machine Learning Engineer,189650,0,United States,Medium
+2022,Senior,FT,Machine Learning Engineer,164996,0,United States,Medium
+2022,Mid-level,FT,Data Analyst,43966,100,Greece,Medium
+2022,Mid-level,FT,Data Analyst,32974,100,Greece,Medium
+2022,Mid-level,FT,Data Engineer,98158,100,United Kingdom,Medium
+2022,Mid-level,FT,Data Engineer,78526,100,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,215300,0,United States,Large
+2022,Mid-level,FT,Data Engineer,76940,100,Greece,Medium
+2022,Senior,FT,Data Engineer,209100,100,United States,Large
+2022,Senior,FT,Data Engineer,154600,100,United States,Large
+2022,Senior,FT,Data Engineer,180000,100,United States,Medium
+2022,Entry-level,FT,Machine Learning Engineer,21983,100,Portugal,Large
+2022,Senior,FT,Data Engineer,80000,100,United States,Medium
+2022,Mid-level,FT,Machine Learning Engineer,78791,100,Canada,Medium
+2022,Executive,FT,Management/Lead,196979,50,Canada,Large
+2022,Mid-level,FT,Machine Learning Engineer,120000,100,United States,Small
+2022,Entry-level,FT,Other,125000,0,United States,Medium
+2022,Mid-level,FT,Other,37236,50,United States,Large
+2022,Senior,FT,Data Engineer,105000,100,United States,Medium
+2022,Senior,FT,Machine Learning Engineer,87932,0,Germany,Medium
+2022,Mid-level,FT,Data Analyst,18442,100,India,Medium
+2022,Mid-level,FT,Data Scientist,31615,100,India,Large
+2022,Mid-level,FT,Machine Learning Engineer,58255,50,Portugal,Large
+2022,Entry-level,FT,Data Analyst,100000,50,United States,Large
+2022,Mid-level,PT,Data Engineer,54957,50,Germany,Large
+2022,Entry-level,FT,Data Scientist,18442,100,India,Medium
+2022,Senior,FT,Data Scientist,162674,100,Germany,Medium
+2022,Entry-level,FT,Data Engineer,120000,100,United States,Medium
+2022,Senior,FT,Other,144000,50,United States,Large
+2022,Senior,FT,Data Scientist,104890,100,United States,Medium
+2022,Senior,FT,Data Engineer,100000,100,United States,Medium
+2022,Senior,FT,Data Scientist,140000,100,United States,Medium
+2022,Mid-level,FT,Data Analyst,135000,100,United States,Medium
+2022,Mid-level,FT,Data Analyst,50000,100,United States,Medium
+2022,Senior,FT,Data Scientist,220000,100,United States,Medium
+2022,Senior,FT,Data Scientist,140000,100,United States,Medium
+2022,Mid-level,FT,Data Scientist,183228,0,United Kingdom,Medium
+2022,Mid-level,FT,Data Scientist,91614,0,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,185100,100,United States,Medium
+2022,Senior,FT,Machine Learning Engineer,220000,100,United States,Medium
+2022,Mid-level,FT,Data Scientist,200000,100,United States,Medium
+2022,Mid-level,FT,Data Scientist,120000,100,United States,Medium
+2022,Senior,FT,Machine Learning Engineer,120000,100,AE,Small
+2022,Senior,FT,Machine Learning Engineer,65000,100,AE,Small
+2022,Executive,FT,Data Engineer,324000,100,United States,Medium
+2022,Executive,FT,Data Engineer,216000,100,United States,Medium
+2022,Senior,FT,Data Engineer,210000,100,United States,Medium
+2022,Senior,FT,Machine Learning Engineer,120000,100,United States,Medium
+2022,Senior,FT,Data Scientist,230000,100,United States,Medium
+2022,Entry-level,PT,Data Scientist,100000,50,OTHER,Medium
+2022,Mid-level,FL,Data Scientist,100000,100,United States,Medium
+2022,Entry-level,CT,Machine Learning Engineer,31875,100,OTHER,Medium
+2022,Senior,FT,Management/Lead,200000,100,United States,Medium
+2022,Mid-level,FT,Data Analyst,75000,100,Canada,Small
+2022,Mid-level,FT,Data Scientist,35590,100,Poland,Large
+2022,Senior,FT,Machine Learning Engineer,78791,100,Canada,Medium
+2022,Senior,FT,Data Scientist,100000,100,United States,Medium
+2022,Mid-level,FT,Machine Learning Engineer,153000,50,United States,Medium
+2022,Entry-level,FT,Data Engineer,58035,100,Germany,Medium
+2022,Senior,FT,Data Scientist,165000,100,United States,Medium
+2022,Senior,FT,Other,93427,50,France,Large
+2022,Entry-level,FT,Data Scientist,52396,100,Canada,Large
+2022,Senior,FT,Machine Learning Engineer,62651,100,Netherlands,Large
+2022,Mid-level,FT,Management/Lead,32974,100,OTHER,Small
+2022,Entry-level,FT,Data Scientist,40000,100,OTHER,Large
+2022,Mid-level,FT,Machine Learning Engineer,87425,100,OTHER,Large
+2022,Senior,FT,Data Engineer,115000,100,United States,Medium
+2022,Entry-level,FT,Data Scientist,86703,50,OTHER,Medium
+2022,Mid-level,FT,Machine Learning Engineer,75000,100,United States,Large
+2022,Mid-level,FT,Other,64849,0,AT,Large
+2022,Entry-level,FT,Other,120000,100,United States,Large
+2022,Mid-level,FT,Data Scientist,157000,100,United States,Large
+2022,Entry-level,FT,Other,150000,100,OTHER,Small
+2022,Mid-level,FT,Data Analyst,70912,50,Canada,Large
+2022,Entry-level,FT,Data Engineer,65000,100,United States,Small
+2022,Senior,FT,Machine Learning Engineer,71444,100,OTHER,Small
+2022,Entry-level,FT,Other,20000,0,Pakistan,Medium
+2022,Mid-level,FT,Data Scientist,48000,100,United States,Small
+2022,Senior,FT,Management/Lead,152500,100,United States,Medium
+2022,Mid-level,FT,Data Engineer,68147,100,France,Medium
+2022,Mid-level,FT,Data Scientist,122346,0,OTHER,Large
+2022,Senior,FT,Data Scientist,380000,100,United States,Large
+2022,Mid-level,FT,Data Scientist,69336,100,Canada,Medium
+2022,Entry-level,FT,Other,10000,100,OTHER,Medium
+2022,Mid-level,FT,Data Analyst,20000,100,Greece,Small
+2022,Senior,FT,Other,405000,100,United States,Large
+2022,Mid-level,FT,Data Scientist,135000,100,United States,Large
+2022,Senior,FT,Data Scientist,177000,100,United States,Large
+2022,Mid-level,FT,Data Scientist,78000,100,United States,Medium
+2022,Senior,FT,Data Analyst,135000,100,United States,Medium
+2022,Senior,FT,Data Analyst,100000,100,United States,Medium
+2022,Senior,FT,Data Analyst,90320,100,United States,Medium
+2022,Mid-level,FT,Data Analyst,85000,0,Canada,Medium
+2022,Mid-level,FT,Data Analyst,75000,0,Canada,Medium
+2022,Senior,FT,Machine Learning Engineer,214000,100,United States,Medium
+2022,Senior,FT,Machine Learning Engineer,192600,100,United States,Medium
+2022,Senior,FT,Other,266400,100,United States,Medium
+2022,Senior,FT,Other,213120,100,United States,Medium
+2022,Senior,FT,Data Analyst,112900,100,United States,Medium
+2022,Senior,FT,Data Engineer,155000,100,United States,Medium
+2022,Mid-level,FT,Data Scientist,141300,0,United States,Medium
+2022,Mid-level,FT,Data Scientist,102100,0,United States,Medium
+2022,Senior,FT,Data Analyst,115934,100,United States,Medium
+2022,Senior,FT,Data Analyst,81666,100,United States,Medium
+2022,Mid-level,FT,Data Engineer,206699,0,United States,Medium
+2022,Mid-level,FT,Data Engineer,99100,0,United States,Medium
+2022,Senior,FT,Data Engineer,130000,100,United States,Medium
+2022,Senior,FT,Data Engineer,115000,100,United States,Medium
+2022,Senior,FT,Data Engineer,110500,100,United States,Medium
+2022,Senior,FT,Data Engineer,130000,100,United States,Medium
+2022,Senior,FT,Data Analyst,99050,100,United States,Medium
+2022,Senior,FT,Data Engineer,160000,100,United States,Medium
+2022,Senior,FT,Data Scientist,205300,0,United States,Large
+2022,Senior,FT,Data Scientist,140400,0,United States,Large
+2022,Senior,FT,Data Scientist,176000,100,United States,Medium
+2022,Senior,FT,Data Scientist,144000,100,United States,Medium
+2022,Senior,FT,Data Engineer,200100,100,United States,Medium
+2022,Senior,FT,Data Engineer,160000,100,United States,Medium
+2022,Senior,FT,Data Engineer,145000,100,United States,Medium
+2022,Senior,FT,Data Engineer,70500,0,United States,Medium
+2022,Senior,FT,Data Scientist,205300,0,United States,Medium
+2022,Senior,FT,Data Scientist,140400,0,United States,Medium
+2022,Senior,FT,Other,205300,0,United States,Medium
+2022,Senior,FT,Other,184700,0,United States,Medium
+2022,Senior,FT,Data Engineer,175100,100,United States,Medium
+2022,Senior,FT,Data Engineer,140250,100,United States,Medium
+2022,Senior,FT,Data Analyst,116150,100,United States,Medium
+2022,Senior,FT,Data Engineer,54000,0,United States,Medium
+2022,Senior,FT,Data Analyst,170000,100,United States,Medium
+2022,Mid-level,FT,Data Analyst,65438,0,United Kingdom,Medium
+2022,Senior,FT,Data Analyst,80000,100,United States,Medium
+2022,Senior,FT,Data Scientist,140000,100,United States,Medium
+2022,Senior,FT,Data Scientist,210000,100,United States,Medium
+2022,Senior,FT,Data Scientist,140000,100,United States,Medium
+2022,Senior,FT,Data Analyst,100000,100,United States,Medium
+2022,Senior,FT,Data Analyst,69000,100,United States,Medium
+2022,Senior,FT,Data Scientist,210000,100,United States,Medium
+2022,Senior,FT,Data Scientist,140000,100,United States,Medium
+2022,Senior,FT,Data Scientist,210000,100,United States,Medium
+2022,Senior,FT,Data Analyst,150075,100,United States,Medium
+2022,Senior,FT,Data Engineer,100000,100,United States,Medium
+2022,Senior,FT,Data Engineer,25000,100,United States,Medium
+2022,Senior,FT,Data Analyst,126500,100,United States,Medium
+2022,Senior,FT,Data Analyst,106260,100,United States,Medium
+2022,Senior,FT,Data Engineer,220110,100,United States,Medium
+2022,Senior,FT,Data Engineer,160080,100,United States,Medium
+2022,Senior,FT,Data Analyst,105000,100,United States,Medium
+2022,Senior,FT,Data Analyst,110925,100,United States,Medium
+2022,Mid-level,FT,Data Analyst,45807,0,United Kingdom,Medium
+2022,Senior,FT,Data Scientist,140000,100,United States,Medium
+2022,Senior,FT,Data Analyst,99000,0,United States,Medium
+2022,Senior,FT,Data Analyst,60000,100,United States,Medium
+2022,Senior,FT,Other,192564,100,United States,Medium
+2022,Senior,FT,Other,144854,100,United States,Medium
+2022,Senior,FT,Data Scientist,230000,100,United States,Medium
+2022,Senior,FT,Data Scientist,150000,100,United States,Medium
+2022,Senior,FT,Management/Lead,150260,100,United States,Medium
+2022,Senior,FT,Management/Lead,109280,100,United States,Medium
+2022,Senior,FT,Data Scientist,210000,100,United States,Medium
+2022,Senior,FT,Data Analyst,170000,100,United States,Medium
+2022,Mid-level,FT,Data Scientist,160000,100,United States,Medium
+2022,Mid-level,FT,Data Scientist,130000,100,United States,Medium
+2022,Entry-level,FT,Data Analyst,67000,0,Canada,Medium
+2022,Entry-level,FT,Data Analyst,52000,0,Canada,Medium
+2022,Senior,FT,Data Engineer,154000,100,United States,Medium
+2022,Senior,FT,Data Engineer,126000,100,United States,Medium
+2022,Senior,FT,Data Analyst,129000,0,United States,Medium
+2022,Senior,FT,Data Analyst,150000,100,United States,Medium
+2022,Mid-level,FT,Other,200000,100,United States,Large
