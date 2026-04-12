@@ -15,7 +15,8 @@ __pycache__/
 
 # Notebooks
 notebooks/
-
+# These will be generated
+models/
 # Logs
 *.log
 
